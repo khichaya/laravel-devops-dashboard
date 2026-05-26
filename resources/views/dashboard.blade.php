@@ -64,7 +64,7 @@
 <body>
 
 <div class="container">
-    <h1>Yahia DevOps Dashboard 🚀</h1>
+    <h1>Yahia Enterprise DevOps Dashboard 🚀</h1>
 
     <div class="grid">
 
